@@ -1,0 +1,32 @@
+.wrap {
+	width: 500px;
+	height: 500px;
+	border: 2px solid #ccc;
+	background-color: bisque;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.calc {
+	display: flex;
+	flex-direction: column;
+	gap: 30px;
+	width: 350px;
+	height: 350px;
+	border: 2px solid #000;
+	padding: 20px;
+}
+
+.input {
+	width: 100%;
+}
+
+.group-btn {
+	display: flex;
+	justify-content: space-between;
+}
+
+.btn {
+	padding: 20px;
+}
