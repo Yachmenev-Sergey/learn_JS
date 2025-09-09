@@ -14,12 +14,12 @@
 		<div class="calc">
 			<input class="input" type="text" id="count1">
 			<input class="input" type="text" id="count2">
-			<div class="group-btn">
-				<button class="btn" id="plus" onclick="operator = '+' "">+</button>
-			  <button class=" btn" id="minus" onclick="operator = '-' ">-</button>
-				<button class="btn" id="Multiplication" onclick="operator = '*' ">*</button>
-				<button class="btn" id="Division" onclick="operator = '/' ">/</button>
-				<button class="btn" onclick="calc()">Посчитать</button>
+			<div id="group-btn" class="group-btn">
+				<button data-type="operator" data-value="+" class="btn" id="plus" onclick=operator='+'>+</button>
+				<button class=" btn" id="minus">-</button>
+				<button class="btn" id="Multiplication">*</button>
+				<button data-type="operator" class="btn" id="Division" data-value="/" onclick=operator='/'>/</button>
+				<button class="btn-result" onclick="calc()">Посчитать</button>
 			</div>
 			<p id="result"></p>
 		</div>

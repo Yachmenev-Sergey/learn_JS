@@ -462,22 +462,89 @@ function passport() {
 // result ??= num1 ?? num2;
 
 // console.log(result);
-
-
-function calc() {
-	let num1 = Number(document.getElementById('count1').value)
-	let num2 = Number(document.getElementById('count2').value)
-	let operator
-	let result
-	// if (operator === "+") {
-	// 	result = num1 + num2
-	// 	console.log(`${num1} + ${num2} = ${num1 + num2}`);
-	if (operator === "/") {
-		result = num1 / num2
-		console.log(`${num1} + ${num2} = ${num1 + num2}`);
-	} else if (operator === "+") {
-		result = num1 + num2
-	}
-	document.getElementById("result").innerHTML = "Ответ: " + result;
-}
+// КАЛЬКУЛЯТОР
+// let operator = document.getElementById('operator')
+// function calc() {
+// 	let num1 = Number(document.getElementById('count1').value)
+// 	let num2 = Number(document.getElementById('count2').value)
+// 	let result
+// 	// if (operator === "+") {
+// 	// 	result = num1 + num2
+// 	// 	console.log(`${num1} + ${num2} = ${num1 + num2}`);
+// 	if (operator === "+") {
+// 		result = num1 + num2
+// 		console.log(`${num1} + ${num2} = ${num1 + num2}`);
+// 	} else if (num2 == 0 && operator === "/") {
+// 		alert('На ноль делить нельзя')
+// 		result = "На ноль делить нельзя"
+// 	}
+// 	document.getElementById("result").innerHTML = "Ответ: " + result;
+// }
 // calc()
+
+//ЦИКЛЫ
+// let num = +prompt("Введите сумму депозита")
+// let depositTime = +prompt("Введите срок депозитиа")
+// const percent = 15
+// const total = 15000
+// let count = 0
+
+// while (count < depositTime) {
+// 	num = num + num * (percent / 100)
+// 	alert(num)
+// 	count++
+// }
+// console.log(num, count);
+
+
+//ИГРА МОРСКОЙ БОЙ
+const positionFirstShip = [1, 2, 3] // Позиция корабля
+const positionSecondShip = [6, 7, 8]
+const positionThirdShip = [15, 16, 17]
+let hits1 = 0
+let hits2 = 0
+let hits3 = 0
+let attempt // Попытка выстрела
+let hits = 0// Попадания
+let isSunk = false // затонул
+
+
+while (isSunk === false) {
+	attempt = +prompt("Выберете диапазон от 1 - 18 для выстрела по кораблю")
+	if (attempt === positionFirstShip[0] || attempt === positionFirstShip[1] || attempt === positionFirstShip[2]) {
+		alert("Попал")
+		hits1++
+		if (hits1 === 3) {
+			alert("Корабль уничтожен")
+		}
+		hits++
+		if (hits === 9) {
+			alert("Все корабли уничтожены")
+			isSunk = true
+		}
+	} else if (attempt === positionSecondShip[0] || attempt === positionSecondShip[1] || attempt === positionSecondShip[2]) {
+		alert("Попал")
+		hits2++
+		if (hits2 === 3) {
+			alert("Корабль уничтожен")
+		}
+		hits++
+		if (hits === 9) {
+			alert("Все корабли уничтожены")
+			isSunk = true
+		}
+	} else if (attempt === positionThirdShip[0] || attempt === positionThirdShip[1] || attempt === positionThirdShip[2]) {
+		alert("Попал")
+		hits3++
+		if (hits3 === 3) {
+			alert("Корабль уничтожен")
+		}
+		hits++
+		if (hits === 9) {
+			alert("Все корабли уничтожены")
+			isSunk = true
+		}
+	} else {
+		alert("Промах")
+	}
+}
